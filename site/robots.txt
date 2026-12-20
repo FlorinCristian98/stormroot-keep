@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /stormroot-keep/
+Sitemap: https://florincristian98.github.io/stormroot-keep/sitemap.xml
